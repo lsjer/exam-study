@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+*.zip
+exam-test-*/
+/work/
+/courses/
+**/materials/
+**/library.json
+**/library.json.bak
+**/progress.json
+**/progress.json.bak

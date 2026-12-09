@@ -1,0 +1,4 @@
+interface:
+  display_name: "期末刷题教练"
+  short_description: "把大量试卷照片整理成题库，从零基础按题型学习，支持分批入库与教学断点恢复"
+  default_prompt: "使用 $exam-study 整理我的期末试卷照片，按题型从基础教我做题，并保存材料进度与学习主线。"
